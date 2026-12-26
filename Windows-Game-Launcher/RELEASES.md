@@ -31,7 +31,7 @@ The original release assets are rehosted in this repository so they remain avail
 [Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v1.1.0)
 
 - [WGL-1.1.0-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.0/WGL-1.1.0-portable.zip)
-- [WGL-1.1.0-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.1/WGL-1.1.0-source.zip)
+- [WGL-1.1.0-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.0/WGL-1.1.0-source.zip)
 - [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.0/SHA256SUMS.txt)
 
 ## v1.0.0
