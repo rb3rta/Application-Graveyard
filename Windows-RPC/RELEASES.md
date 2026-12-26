@@ -1,15 +1,18 @@
 # Windows RPC releases
 
-Release files remain hosted by the original repository. Use the links below to access the official release pages and their downloadable assets.
+The original release assets are rehosted in this repository so they remain available from the [Application Graveyard Releases page](https://github.com/rb3rta/Application-Graveyard/releases).
 
-## Releases
+## Windows RPC 1.0.1
 
-- [Windows RPC Final — untagged release](https://github.com/rb3rta/Windows-RPC/releases/tag/untagged-9c161be020e39049134f)
-  - [Windows-RPC-setup.exe](https://github.com/rb3rta/Windows-RPC/releases/download/untagged-9c161be020e39049134f/Windows-RPC-setup.exe)
-- [Windows RPC Final — 1.0.1](https://github.com/rb3rta/Windows-RPC/releases/tag/1.0.1)
-  - [Windows-RPC-setup.exe](https://github.com/rb3rta/Windows-RPC/releases/download/1.0.1/Windows-RPC-setup.exe)
-  - [Windows-RPC-linux.AppImage](https://github.com/rb3rta/Windows-RPC/releases/download/1.0.1/Windows-RPC-linux.AppImage)
-  - [Windows-RPC-linux.deb](https://github.com/rb3rta/Windows-RPC/releases/download/1.0.1/Windows-RPC-linux.deb)
-  - [Windows-RPC-macos.dmg](https://github.com/rb3rta/Windows-RPC/releases/download/1.0.1/Windows-RPC-macos.dmg)
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/windows-rpc-1.0.1)
 
-[View all releases](https://github.com/rb3rta/Windows-RPC/releases)
+- [Windows-RPC-setup.exe](https://github.com/rb3rta/Application-Graveyard/releases/download/windows-rpc-1.0.1/Windows-RPC-setup.exe)
+- [Windows-RPC-linux.AppImage](https://github.com/rb3rta/Application-Graveyard/releases/download/windows-rpc-1.0.1/Windows-RPC-linux.AppImage)
+- [Windows-RPC-linux.deb](https://github.com/rb3rta/Application-Graveyard/releases/download/windows-rpc-1.0.1/Windows-RPC-linux.deb)
+- [Windows-RPC-macos.dmg](https://github.com/rb3rta/Application-Graveyard/releases/download/windows-rpc-1.0.1/Windows-RPC-macos.dmg)
+
+## Windows RPC — Initial Release
+
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/windows-rpc-initial)
+
+- [Windows-RPC-setup.exe](https://github.com/rb3rta/Application-Graveyard/releases/download/windows-rpc-initial/Windows-RPC-setup.exe)
