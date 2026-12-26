@@ -2,7 +2,7 @@
 
 An archive of retired, experimental, and legacy applications by [rb3rta](https://github.com/rb3rta).
 
-Each project is stored in its own folder. The original source tree is preserved under the project's `source/` directory, while the project-level README explains what the application does, how it was built, and where its releases can be found.
+Each project is stored in its own folder. The original source tree is preserved under the project's `source/` directory, while the project-level README explains what the application does, how it was built, and where its archived releases can be found.
 
 ## Archived applications
 
@@ -18,6 +18,7 @@ Each project is stored in its own folder. The original source tree is preserved 
 
 - The original repositories remain unchanged.
 - Archived source is copied from each project's `main` branch.
-- Release manifests link to the original GitHub release pages and downloadable assets.
-- Release binaries are not duplicated in this repository.
+- Release assets have been re-added to this repository's [Releases](https://github.com/rb3rta/Application-Graveyard/releases) as downloadable files.
+- Each project release manifest links to the corresponding release and assets in this repository.
+- Windows Screen Recorder had no upstream GitHub releases to re-add; its archived source is still included.
 - Check each project's own license and third-party notices before redistributing or modifying it.
