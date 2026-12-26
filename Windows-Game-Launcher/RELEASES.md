@@ -1,21 +1,51 @@
 # Windows Game Launcher releases
 
-Release files remain hosted by the original repository.
+The original release assets are rehosted in this repository so they remain available from the [Application Graveyard Releases page](https://github.com/rb3rta/Application-Graveyard/releases).
 
-## v1.2.1 — WGL 1.2.1
+## v1.2.1
 
-[Open the release](https://github.com/rb3rta/Windows-Game-Launcher/releases/tag/v1.2.1)
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v1.2.1)
 
-- [WGL-1.2.1-portable.zip](https://github.com/rb3rta/Windows-Game-Launcher/releases/download/v1.2.1/WGL-1.2.1-portable.zip)
-- [WGL-1.2.1-source.zip](https://github.com/rb3rta/Windows-Game-Launcher/releases/download/v1.2.1/WGL-1.2.1-source.zip)
-- [SHA256SUMS.txt](https://github.com/rb3rta/Windows-Game-Launcher/releases/download/v1.2.1/SHA256SUMS.txt)
+- [WGL-1.2.1-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.2.1/WGL-1.2.1-portable.zip)
+- [WGL-1.2.1-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.2.1/WGL-1.2.1-source.zip)
+- [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.2.1/SHA256SUMS.txt)
 
-## Earlier releases
+## v1.2.0
 
-- [v1.2.0](https://github.com/rb3rta/Windows-Game-Launcher/releases/tag/v1.2.0)
-- [v1.1.1](https://github.com/rb3rta/Windows-Game-Launcher/releases/tag/v1.1.1)
-- [v1.1.0](https://github.com/rb3rta/Windows-Game-Launcher/releases/tag/v1.1.0)
-- [v1.0.0](https://github.com/rb3rta/Windows-Game-Launcher/releases/tag/v1.0.0)
-- [v0.3.0](https://github.com/rb3rta/Windows-Game-Launcher/releases/tag/v0.3.0)
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v1.2.0)
 
-[View all releases](https://github.com/rb3rta/Windows-Game-Launcher/releases)
+- [WGL-1.2.0-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.2.0/WGL-1.2.0-portable.zip)
+- [WGL-1.2.0-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.2.0/WGL-1.2.0-source.zip)
+- [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.2.0/SHA256SUMS.txt)
+
+## v1.1.1
+
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v1.1.1)
+
+- [WGL-1.1.1-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.1/WGL-1.1.1-portable.zip)
+- [WGL-1.1.1-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.1/WGL-1.1.1-source.zip)
+- [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.1/SHA256SUMS.txt)
+
+## v1.1.0
+
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v1.1.0)
+
+- [WGL-1.1.0-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.0/WGL-1.1.0-portable.zip)
+- [WGL-1.1.0-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.1/WGL-1.1.0-source.zip)
+- [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.1.0/SHA256SUMS.txt)
+
+## v1.0.0
+
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v1.0.0)
+
+- [WGL-1.0.0-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.0.0/WGL-1.0.0-portable.zip)
+- [WGL-1.0.0-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.0.0/WGL-1.0.0-source.zip)
+- [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v1.0.0/SHA256SUMS.txt)
+
+## v0.3.0
+
+[Open the archived release](https://github.com/rb3rta/Application-Graveyard/releases/tag/wgl-v0.3.0)
+
+- [WGL-0.3.0-portable.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v0.3.0/WGL-0.3.0-portable.zip)
+- [WGL-0.3.0-source.zip](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v0.3.0/WGL-0.3.0-source.zip)
+- [SHA256SUMS.txt](https://github.com/rb3rta/Application-Graveyard/releases/download/wgl-v0.3.0/SHA256SUMS.txt)
