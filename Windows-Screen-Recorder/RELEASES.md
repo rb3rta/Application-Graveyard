@@ -1,6 +1,5 @@
 # Windows Screen Recorder releases
 
-No GitHub releases are currently published for Windows Screen Recorder.
+No upstream GitHub releases or downloadable release assets were present for Windows Screen Recorder, so there is nothing to re-add here.
 
-- [Open the original repository](https://github.com/rb3rta/Windows-Screen-Recorder)
-- [Check the original Releases page](https://github.com/rb3rta/Windows-Screen-Recorder/releases)
+The archived source is available in [Windows-Screen-Recorder/source](source/).
